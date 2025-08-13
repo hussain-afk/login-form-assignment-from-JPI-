@@ -1,0 +1,50 @@
+body{
+    background-color: rgb(42, 42, 42);
+}
+fieldset{
+    border: none;
+}
+.form-div{
+    margin-top: 100px;
+    /* border: 2px solid blue; */
+    background-color: rgba(9, 10, 10, 0.461);
+    width: 400px;
+    border-radius: 30px;
+}
+input{
+    margin-top: 10px;
+    width: 250px;
+    height: 30px;
+    border-radius: 20px;
+    border: 0.01px solid;
+}
+label{
+    /* margin-top: 200px; */
+    font-size: large;
+    font-weight: bold;
+    color: aqua;
+}
+::placeholder{
+    margin-right: 100px;
+    font-size: larger;
+    color: rgb(255, 23, 23);
+}
+#btn{
+    margin-top: 20px;
+    width: 250px;
+    height: 30px;
+    border-radius: 50px;
+    border: none;
+    background-color: blue;
+    transition: 0.5s;
+}
+#btn:hover{
+    transform: scale(1.1);
+    background-color: rgb(174, 0, 255);
+}
+li{
+    list-style: none;
+    color: aqua;
+    font-weight: bold;
+    font-size: medium;
+}
